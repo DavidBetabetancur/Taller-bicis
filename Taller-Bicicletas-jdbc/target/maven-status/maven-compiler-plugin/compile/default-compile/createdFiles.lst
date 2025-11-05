@@ -1,0 +1,6 @@
+model\Bicicletas.class
+db\Conexion.class
+Main.class
+repository\VentasRepository.class
+repository\BicisRepository.class
+model\Ventas.class
